@@ -1,0 +1,6 @@
+envjarvis/
+venv/
+.env/
+__pycache__/
+*.dll
+*.pyd
